@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "name": "Alex Sample",
+    "email": "alex.sample@example.com",
+    "phone": "(555) 123-4567",
+    "location": "Springfield, IL (Remote)",
+    "linkedin": "linkedin.com/in/alex-sample",
+    "github": "github.com/alex-sample"
+  },
+  "professional_summary": "Senior backend engineer with 6 years building distributed data platforms in fintech and logistics. Architects event-driven services and owns the on-call rotation for a payments pipeline processing millions of transactions daily.",
+  "global_immutable_skills": {
+    "languages": [
+      "Python", "Go", "SQL", "TypeScript"
+    ],
+    "frameworks_and_web": [
+      "FastAPI", "gRPC", "React"
+    ],
+    "cloud_and_infra": [
+      "AWS", "Docker", "Kubernetes", "Terraform"
+    ],
+    "developer_tooling": [
+      "Git", "CI/CD pipelines", "Code reviews"
+    ]
+  },
+  "work_history": [
+    {
+      "company": "Example Payments Inc.",
+      "role_title": "Senior Backend Engineer",
+      "location": "Remote",
+      "start_date": "Jan 2022",
+      "end_date": "Present",
+      "core_metrics": {
+        "daily_transactions": "2M+",
+        "uptime": "99.99%",
+        "engineers_on_team": "8"
+      },
+      "bullet_points_raw": [
+        "Designed the event-driven ledger service processing 2M+ daily transactions at 99.99% uptime, using Kafka for durable ordering and idempotent consumers.",
+        "Led a team of 8 engineers migrating the monolith to gRPC microservices on Kubernetes, cutting deploy time from 40 minutes to under 5."
+      ]
+    },
+    {
+      "company": "Example Logistics Co.",
+      "role_title": "Software Engineer",
+      "location": "Remote",
+      "start_date": "Jun 2019",
+      "end_date": "Dec 2021",
+      "core_metrics": {
+        "routes_optimized_daily": "10,000+",
+        "cost_reduction": "12%"
+      },
+      "bullet_points_raw": [
+        "Built a route-optimization service handling 10,000+ daily deliveries, reducing fuel cost 12% through a constraint-solver rewrite in Go."
+      ]
+    }
+  ],
+  "selected_projects": [
+    {
+      "title": "Open Source Metrics Dashboard",
+      "context": "Personal Project",
+      "core_metrics": {
+        "github_stars": "300+"
+      },
+      "bullet_points": [
+        "Built and open-sourced a self-hosted metrics dashboard in TypeScript and React, reaching 300+ GitHub stars."
+      ]
+    }
+  ],
+  "education_and_certifications": {
+    "degrees": [
+      {
+        "type": "BS",
+        "major": "Computer Science",
+        "institution": "State University",
+        "date": "May 2019",
+        "gpa": "3.7"
+      }
+    ],
+    "certifications": [
+      {
+        "title": "AWS Certified Solutions Architect - Associate",
+        "issuer": "Amazon Web Services",
+        "date": "Mar 2023"
+      }
+    ]
+  },
+  "prohibited_claims": [
+    {
+      "term": "Java",
+      "rule": "No production Java experience. Production languages are Python, Go, and TypeScript.",
+      "confirmed": true
+    },
+    {
+      "term": "Azure",
+      "rule": "No hands-on Azure experience. Cloud depth is AWS.",
+      "confirmed": true
+    }
+  ]
+}

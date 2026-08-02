@@ -1,0 +1,26 @@
+Senior Backend Engineer — Example Payments Inc.
+Remote (US)
+
+About the role:
+We're looking for a Senior Backend Engineer to help scale our payments ledger platform. You'll
+own critical services processing millions of transactions per day, work closely with our
+infrastructure team on Kubernetes, and mentor engineers on the team.
+
+Responsibilities:
+- Design and operate event-driven microservices handling high-volume transaction data
+- Own on-call rotation for payment-critical systems with strict uptime SLAs
+- Lead migrations from monolithic services to gRPC-based microservices
+- Partner with infrastructure on Kubernetes deployment and CI/CD pipeline improvements
+- Mentor mid-level engineers and participate in system design reviews
+
+Requirements:
+- 5+ years of backend engineering experience, ideally in fintech or high-throughput systems
+- Strong proficiency in Python or Go
+- Experience with Kafka or similar event-streaming systems
+- Experience with Kubernetes and containerized deployments
+- Track record of leading technical migrations and improving deploy reliability
+
+Nice to have:
+- Experience with gRPC and protocol buffers
+- AWS certification
+- Prior experience in a regulated or compliance-heavy industry
